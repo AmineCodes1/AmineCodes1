@@ -112,4 +112,3 @@
 </tr>
 </table>
 
-<p align="center"><sub>Mohamed Amine Abdelmoumen · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aminecodes1">GitSkins</a></sub></p>
